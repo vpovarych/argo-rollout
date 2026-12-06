@@ -6,7 +6,7 @@ metadata:
     tier: front
   name: vote
 spec:
-  replicas: 7
+  replicas: 9
   selector:
     matchLabels:
       app: vote
@@ -24,7 +24,7 @@ spec:
         tier: front
     spec:
       containers:
-      - image: schoolofdevops/vote:v23
+      - image: schoolofdevops/vote:v24
         name: vote
         imagePullPolicy: Always
         resources: 
